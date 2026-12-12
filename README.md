@@ -14,7 +14,7 @@
 
 Elite Tabs is a browser-based music workspace for guitarists. Open a compatible audio file to get note suggestions, or import an existing music score or tablature. Review the result, make corrections, practice with playback, and export your work.
 
-> This repository is a public-facing introduction and resource collection. **The Elite Tabs product source code is maintained in a separate private repository and is not included here.** Public visibility of this repository does not grant permission to reuse the Elite Tabs name, logo, or artwork.
+> **Elite Tabs is a proprietary product. Its application source code is maintained privately.**
 
 ## What you can do
 
@@ -66,7 +66,3 @@ Elite Tabs is created and maintained by **Zyther Dev**.
 - Website: [elitetabs.zyther.dev](https://elitetabs.zyther.dev)
 - Project owner: [Zyther Dev](https://zyther.dev)
 - GitHub: [@zytherdev](https://github.com/zytherdev)
-
-## Public repository contents
-
-This repository contains a product overview, a user guide, and selected brand and illustration assets. It does **not** contain the Elite Tabs application source, build pipeline, models, or runtime dependencies. No open-source license is granted for the product branding or artwork by publishing these materials here.
