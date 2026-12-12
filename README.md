@@ -14,8 +14,6 @@
 
 Elite Tabs is a browser-based music workspace for guitarists. Open a compatible audio file to get note suggestions, or import an existing music score or tablature. Review the result, make corrections, practice with playback, and export your work.
 
-> **Elite Tabs is a proprietary product. Its application source code is maintained privately.**
-
 ## What you can do
 
 - **Explore and review music files:** Open MSCZ, MSCX, MusicXML/MXL, MIDI, Guitar Pro, PowerTab, and ABC files in your browser.
